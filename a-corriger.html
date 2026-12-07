@@ -1,0 +1,36 @@
+
+<!--
+Les 7 défauts :
+1. Absence de DOCTYPE : le navigateur peut utiliser le mode quirks.
+2. Absence de lang="fr" : les lecteurs d'écran ne connaissent pas la langue du document.
+3. strong mal fermé : les balises ne sont pas correctement imbriquées.
+4. hr dans p : hr n'est pas autorisé dans un paragraphe.
+5. Deux id identiques : un id doit être unique.
+6. title sans guillemets : la valeur contient plusieurs mots et doit être encadrée.
+7. p après html : le paragraphe est placé en dehors du document HTML.
+-->
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Page à corriger</title>
+</head>
+<body>
+    <p>Bienvenue au <strong>club de code.</strong></p>
+
+    <p>Nos ateliers ont lieu le mercredi</p>
+    <hr>
+    <p>de 14 h à 17 h.</p>
+
+    <p id="info">Salle B12</p>
+    <p id="niveaux">Ouverts à tous les niveaux</p>
+
+    <p title="horaires du club">Entrée libre</p>
+
+    <p>Contact : club@tek-up.tn<br>
+    Tél. : 70 000 000</p>
+
+    <p>Texte ajouté après la fin du document</p>
+</body>
+</html>
