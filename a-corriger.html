@@ -1,36 +1,40 @@
-
-<!--
-Les 7 défauts :
-1. Absence de DOCTYPE : le navigateur peut utiliser le mode quirks.
-2. Absence de lang="fr" : les lecteurs d'écran ne connaissent pas la langue du document.
-3. strong mal fermé : les balises ne sont pas correctement imbriquées.
-4. hr dans p : hr n'est pas autorisé dans un paragraphe.
-5. Deux id identiques : un id doit être unique.
-6. title sans guillemets : la valeur contient plusieurs mots et doit être encadrée.
-7. p après html : le paragraphe est placé en dehors du document HTML.
--->
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Page à corriger</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club de Code - Informations</title>
 </head>
 <body>
-    <p>Bienvenue au <strong>club de code.</strong></p>
+    <header>
+        <a href="index.html">
+            <img src="images/logo.svg" alt="Retour à l'accueil du TEK-UP Code Club" width="120" height="60">
+        </a>
+        <span>TEK-UP Code Club</span>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="activites.html">Activités</a></li>
+                <li><a href="inscription.html">Inscription</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <p>Nos ateliers ont lieu le mercredi</p>
-    <hr>
-    <p>de 14 h à 17 h.</p>
+    <main>
+        <h1>Bienvenue au club de code</h1>
+        <section>
+            <h2>Informations pratiques</h2>
+            <p>Nos ateliers ont lieu le mercredi de 14 h à 17 h en <strong>Salle B12</strong>.</p>
+            <p>Ouverts à tous les niveaux. Entrée libre.</p>
+        </section>
+    </main>
 
-    <p id="info">Salle B12</p>
-    <p id="niveaux">Ouverts à tous les niveaux</p>
-
-    <p title="horaires du club">Entrée libre</p>
-
-    <p>Contact : club@tek-up.tn<br>
-    Tél. : 70 000 000</p>
-
-    <p>Texte ajouté après la fin du document</p>
+    <footer>
+        <address>
+            Contact : <a href="mailto:club@tek-up.tn">club@tek-up.tn</a><br>
+            Tél. : <a href="tel:+21670000000">70 000 000</a>
+        </address>
+        <p>&copy; 2026 TEK-UP Code Club — Tous droits réservés.</p>
+    </footer>
 </body>
 </html>

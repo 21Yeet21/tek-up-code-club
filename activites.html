@@ -5,164 +5,217 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Activités - TEK-UP Code Club</title>
-    <meta name="description" content="Découvrez les ateliers, hackathons et activités du TEK-UP Code Club.">
-    <meta name="author" content="Ayoub Touihri">
-
-    <style>
-        table, th, td {
-            border: 1px solid #555;
-            border-collapse: collapse;
-            padding: 4px 8px;
-        }
-    </style>
 </head>
-<body>
+<body id="top">
 
-    <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="activites.html" aria-current="page">Activités</a></li>
-        <li><a href="inscription.html">Inscription</a></li>
-    </ul>
-
-    <hr>
-
-    <h1>Nos activités</h1>
-
-    <h2>Sommaire</h2>
-    <ul>
-        <li><a href="#ateliers">Ateliers hebdomadaires</a></li>
-        <li><a href="#hackathon">Hackathon</a></li>
-        <li><a href="#planning">Planning de la semaine</a></li>
-        <li><a href="#lexique">Lexique</a></li>
-    </ul>
-
-    <hr>
-
-    <h2 id="ateliers">Ateliers hebdomadaires</h2>
-
-    <p>
-        Chaque semaine, les membres participent à des ateliers
-        pour développer leurs compétences informatiques.
-    </p>
-
-    <h3>Thèmes du semestre</h3>
-
-    <ul>
-        <li>Développement web
-            <ul>
-                <li>HTML</li>
-                <li>JavaScript</li>
-            </ul>
-        </li>
-        <li>Programmation
-            <ul>
-                <li>Python</li>
-                <li>Algorithmique</li>
-            </ul>
-        </li>
-    </ul>
-
-    <hr>
-
-    <h2 id="hackathon">Hackathon</h2>
-
-    <p>
-        Le Hackathon est un événement où les étudiants travaillent
-        en équipe pour créer un projet informatique.
-    </p>
-
-    <h3>Déroulement du Hackathon</h3>
-
-    <ol>
-        <li>Formation des équipes.</li>
-        <li>Choix d'une idée de projet.</li>
-        <li>Développement de la solution.</li>
-        <li>Présentation des projets devant le jury.</li>
-    </ol>
-
-    <p>
-        <a href="docs/reglement.pdf" download>
-            Télécharger le règlement (format PDF)
+    <header>
+        <a href="index.html">
+            <img src="images/logo.svg"
+                 alt="Retour à l'accueil du TEK-UP Code Club"
+                 width="120"
+                 height="60">
         </a>
-    </p>
 
-    <hr>
+        <span>TEK-UP Code Club</span>
 
-    <h2 id="planning">Planning de la semaine</h2>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="activites.html" aria-current="page">Activités</a></li>
+                <li><a href="inscription.html">Inscription</a></li>
+            </ul>
+        </nav>
+    </header>
 
-<table>
-    <caption>Planning hebdomadaire du TEK-UP Code Club</caption>
+    <main>
+        <h1>Nos activités</h1>
 
-    <thead>
-        <tr>
-            <th scope="col">Créneau</th>
-            <th scope="col">Lundi</th>
-            <th scope="col">Mercredi</th>
-        </tr>
-    </thead>
+        <nav aria-label="Sommaire des activités">
+            <h2>Sommaire</h2>
+            <ul>
+                <li><a href="#developpement">Développement web</a></li>
+                <li><a href="#programmation">Programmation</a></li>
+                <li><a href="#cybersecurite">Cybersécurité</a></li>
+                <li><a href="#hackathon">Hackathon</a></li>
+                <li><a href="#planning">Planning de la semaine</a></li>
+                <li><a href="#lexique">Lexique</a></li>
+            </ul>
+        </nav>
 
-  
-<tbody>
-    <tr>
-        <th scope="row">14h - 15h</th>
-        <td colspan="2">Atelier découverte</td>
-    </tr>
+        <article id="developpement">
+            <h2>Atelier de développement web</h2>
 
-    <tr>
-        <th scope="row">15h - 16h</th>
-        <td>Atelier HTML</td>
-        <td rowspan="2">Hackathon</td>
-    </tr>
+            <figure>
+                <img src="images/atelier-developpement.jpg"
+                     alt="Un ordinateur affichant du code HTML dans un environnement de travail"
+                     width="800"
+                     height="450"
+                     loading="lazy">
+                <figcaption>Atelier de développement web</figcaption>
+            </figure>
 
-    <tr>
-        <th scope="row">16h - 17h</th>
-        <td>Projet en équipe</td>
-    </tr>
-</tbody>
+            <p>
+                Les membres découvrent la création de sites web
+                avec HTML, CSS et JavaScript.
+            </p>
+        </article>
 
+        <article id="programmation">
+            <h2>Atelier de programmation</h2>
 
-    <tfoot>
-        <tr>
-            <th scope="row">Total</th>
-            <td>3 créneaux</td>
-            <td>3 créneaux</td>
-        </tr>
-    </tfoot>
-</table>
-    <hr>
+            <figure>
+                <img src="images/atelier-programmation.jpg"
+                     alt="Des étudiants collaborent autour d'un ordinateur"
+                     width="800"
+                     height="450"
+                     loading="lazy">
+                <figcaption>Atelier de programmation</figcaption>
+            </figure>
 
-    <h2 id="lexique">Lexique</h2>
+            <p>
+                Les étudiants apprennent les bases de la programmation,
+                l'algorithmique et la résolution de problèmes.
+            </p>
+        </article>
 
-    <dl>
-        <dt>HTML</dt>
-        <dd>Langage utilisé pour structurer le contenu des pages web.</dd>
+        <article id="cybersecurite">
+            <h2>Atelier de cybersécurité</h2>
 
-        <dt>Hackathon</dt>
-        <dd>Événement collaboratif consacré à la création de projets informatiques.</dd>
-    </dl>
+            <figure>
+                <img src="images/atelier-cybersecurite.jpg"
+                     alt="Une illustration numérique représentant la protection d'un réseau informatique"
+                     width="800"
+                     height="450"
+                     loading="lazy">
+                <figcaption>Atelier de cybersécurité</figcaption>
+            </figure>
 
-    <p>
-        Pour approfondir vos connaissances, consultez
-        <a href="https://developer.mozilla.org/fr/docs/Web/HTML"
-           target="_blank"
-           rel="noopener noreferrer">
-            la documentation HTML de MDN (nouvel onglet).
-        </a>
-    </p>
+            <p>
+                Les participants découvrent les principes de la sécurité
+                informatique et la protection des systèmes et des réseaux.
+            </p>
+        </article>
 
-    <p><a href="#top">Retour en haut</a></p>
+        <article id="hackathon">
+            <h2>Hackathon</h2>
 
-    <hr>
+            <figure>
+                <img src="images/hackathon.jpg"
+                     alt="Une équipe travaille ensemble sur un projet informatique"
+                     width="800"
+                     height="450"
+                     loading="lazy">
+                <figcaption>Présentation des projets du Hackathon</figcaption>
+            </figure>
 
-    <p>
-        Contact :
-        <a href="mailto:club@tek-up.tn?subject=Demande%20d'information">Envoyer un email</a>
-        <br>
-        Téléphone :
-        <a href="tel:+21670000000">+216 70 000 000</a>
-    </p>
+            <p>
+                Le Hackathon est un événement où les étudiants travaillent
+                en équipe pour créer un projet informatique.
+            </p>
 
-    <small>&copy; 2026 TEK-UP Code Club &mdash; Tous droits réservés.</small>
+            <h3>Déroulement du Hackathon</h3>
+
+            <ol>
+                <li>Formation des équipes.</li>
+                <li>Choix d'une idée de projet.</li>
+                <li>Développement de la solution.</li>
+                <li>Présentation des projets devant le jury.</li>
+            </ol>
+
+            <p>
+                <a href="docs/reglement.pdf" download>
+                    Télécharger le règlement (format PDF)
+                </a>
+            </p>
+        </article>
+
+        <section id="planning">
+            <h2>Planning de la semaine</h2>
+
+            <table>
+                <caption>Créneaux des activités</caption>
+
+                <thead>
+                    <tr>
+                        <th scope="col">Créneau</th>
+                        <th scope="col">Lundi</th>
+                        <th scope="col">Mercredi</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <th scope="row">14h - 15h</th>
+                        <td>Atelier découverte</td>
+                        <td>Atelier découverte</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">15h - 16h</th>
+                        <td>Atelier HTML</td>
+                        <td>Hackathon</td>
+                    </tr>
+
+                    <tr>
+                        <th scope="row">16h - 17h</th>
+                        <td>Projet en équipe</td>
+                        <td>Hackathon</td>
+                    </tr>
+                </tbody>
+
+                <tfoot>
+                    <tr>
+                        <th scope="row">Total</th>
+                        <td>3 créneaux</td>
+                        <td>3 créneaux</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <section id="lexique">
+            <h2>Lexique</h2>
+
+            <dl>
+                <dt>HTML</dt>
+                <dd>
+                    Langage utilisé pour structurer le contenu des pages web.
+                </dd>
+
+                <dt>Hackathon</dt>
+                <dd>
+                    Événement collaboratif consacré à la création de projets informatiques.
+                </dd>
+            </dl>
+
+            <p>
+                Pour approfondir vos connaissances, consultez
+                <a href="https://developer.mozilla.org/fr/docs/Web/HTML"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    la documentation HTML de MDN (nouvel onglet)
+                </a>.
+            </p>
+        </section>
+
+        <p><a href="#top">Retour en haut</a></p>
+
+    </main>
+
+    <footer>
+        <address>
+            Contact :
+            <a href="mailto:club@tek-up.tn?subject=Demande%20d'information">
+                club@tek-up.tn
+            </a>
+            <br>
+
+            Téléphone :
+            <a href="tel:+21670000000">+216 70 000 000</a>
+        </address>
+
+        <p>&copy; 2026 TEK-UP Code Club — Tous droits réservés.</p>
+    </footer>
 
 </body>
 </html>

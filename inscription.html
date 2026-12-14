@@ -1,71 +1,138 @@
-
+```html
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Inscription - TEK-UP Code Club</title>
-    <meta name="description" content="Découvrez les étapes et les conditions pour rejoindre le TEK-UP Code Club.">
-    <meta name="author" content="Ayoub Touihri">
+    <title>Accueil - TEK-UP Code Club</title>
 </head>
 <body>
 
-    <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="activites.html">Activités</a></li>
-        <li><a href="inscription.html" aria-current="page">Inscription</a></li>
-    </ul>
+    <header>
+        <a href="index.html">
+            <img src="images/logo.svg"
+                 alt="Retour à l'accueil du TEK-UP Code Club"
+                 width="120"
+                 height="60">
+        </a>
 
-    <hr>
+        <span>TEK-UP Code Club</span>
 
-    <h1>Inscription au TEK-UP Code Club</h1>
+        <nav aria-label="Menu principal">
+            <ul>
+                <li><a href="index.html" aria-current="page">Accueil</a></li>
+                <li><a href="activites.html">Activités</a></li>
+                <li><a href="inscription.html">Inscription</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <p>
-        Vous souhaitez rejoindre notre club ?
-        Suivez les étapes ci-dessous pour devenir membre.
-    </p>
+    <main>
+        <h1>Bienvenue au TEK-UP Code Club</h1>
 
-    <h2>Étapes d'inscription</h2>
+        <section>
+            <h2>Présentation du club</h2>
 
-    <ol>
-        <li>Consulter les <a href="activites.html">activités du club</a>.</li>
-        <li>Consulter le <a href="activites.html#planning">planning de la semaine</a>.</li>
-        <li>Contacter le club par email.</li>
-        <li>Confirmer votre participation auprès des responsables.</li>
-    </ol>
+            <p>
+                Le club de programmation de notre école. Notre objectif est
+                de réunir les étudiants passionnés par l'informatique.
+            </p>
 
-    <hr>
+            <h3>Pourquoi nous rejoindre ?</h3>
 
-    <h2>Conditions</h2>
+            <ul>
+                <li>Apprendre de nouvelles technologies et améliorer ses compétences.</li>
+                <li>Participer à des projets informatiques en équipe.</li>
+                <li>Partager ses connaissances avec les autres membres.</li>
+            </ul>
 
-    <p>
-        L'inscription au TEK-UP Code Club est ouverte à tous les étudiants
-        intéressés par la programmation et les nouvelles technologies.
-    </p>
+            <p>
+                Nous encourageons la créativité et l'<em>apprentissage pratique</em>
+                dans une ambiance conviviale. Le
+                <abbr title="HyperText Markup Language">HTML</abbr>
+                est une technologie importante pour apprendre à créer des pages web.
+            </p>
+        </section>
 
-    <ul>
-        <li>Être étudiant à TEK-UP.</li>
-        <li>Être motivé pour apprendre et partager ses connaissances.</li>
-        <li>Respecter les autres membres du club.</li>
-        <li>Participer aux activités proposées.</li>
-    </ul>
+        <section>
+            <h2>Vidéo de présentation</h2>
 
-    <p>
-        Pour toute question concernant l'inscription,
-        vous pouvez nous contacter par email.
-    </p>
+            <video controls
+                   poster="images/presentation-poster.jpg"
+                   preload="metadata"
+                   width="800"
+                   height="450">
 
-    <hr>
+                <source src="videos/presentation.mp4" type="video/mp4">
 
-    <p>
-        Contact :
-        <a href="mailto:club@tek-up.tn?subject=Demande%20d'information">Envoyer un email</a>
-        <br>
-        Téléphone :
-        <a href="tel:+21670000000">+216 70 000 000</a>
-    </p>
+                <track src="subtitles/presentation-fr.vtt"
+                       kind="captions"
+                       srclang="fr"
+                       label="Français"
+                       default>
 
-    <small>&copy; 2026 TEK-UP Code Club &mdash; Tous droits réservés.</small>
+                Votre navigateur ne prend pas en charge la lecture vidéo.
+                <a href="videos/presentation.mp4">
+                    Télécharger la vidéo de présentation
+                </a>.
+            </video>
+        </section>
+
+        <section>
+            <h2>Notre localisation</h2>
+
+            <iframe
+                title="Carte OpenStreetMap montrant TEK-UP à Ariana"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=10.187,36.896,10.193,36.900&amp;layer=mapnik&amp;marker=36.898035,10.190195"
+                width="600"
+                height="400"
+                style="border:0;"
+                loading="lazy">
+            </iframe>
+        </section>
+
+        <section>
+            <h2>Prochain rendez-vous</h2>
+
+            <p>
+                Notre prochain atelier aura lieu le 15 janvier 2027.
+                Nous allons préparer notre prochain événement.
+            </p>
+
+            <p>
+                Découvrez le programme de notre
+                <a href="activites.html#hackathon">prochain Hackathon</a>.
+            </p>
+        </section>
+    </main>
+
+    <aside>
+        <h2>Le mot du président</h2>
+
+        <blockquote>
+            <p>
+                Le code est un outil pour apprendre, créer et partager.
+                Ensemble, nous pouvons transformer nos idées en projets.
+            </p>
+        </blockquote>
+
+        <p>Le président du TEK-UP Code Club</p>
+    </aside>
+
+    <footer>
+        <address>
+            Contact :
+            <a href="mailto:club@tek-up.tn?subject=Demande%20d'information">
+                club@tek-up.tn
+            </a>
+            <br>
+            Téléphone :
+            <a href="tel:+21670000000">+216 70 000 000</a>
+        </address>
+
+        <p>&copy; 2026 TEK-UP Code Club — Tous droits réservés.</p>
+    </footer>
 
 </body>
 </html>
+```
