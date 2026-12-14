@@ -1,10 +1,10 @@
-```html
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Accueil - TEK-UP Code Club</title>
+    <title>Inscription - TEK-UP Code Club</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
@@ -20,104 +20,190 @@
 
         <nav aria-label="Menu principal">
             <ul>
-                <li><a href="index.html" aria-current="page">Accueil</a></li>
+                <li><a href="index.html">Accueil</a></li>
                 <li><a href="activites.html">Activités</a></li>
-                <li><a href="inscription.html">Inscription</a></li>
+                <li><a href="inscription.html" aria-current="page">Inscription</a></li>
+                <li><a href="merci.html">Confirmation</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <h1>Bienvenue au TEK-UP Code Club</h1>
+        <h1>Inscription au TEK-UP Code Club</h1>
 
         <section>
-            <h2>Présentation du club</h2>
+            <h2>Formulaire d'inscription</h2>
 
             <p>
-                Le club de programmation de notre école. Notre objectif est
-                de réunir les étudiants passionnés par l'informatique.
+                Vous souhaitez rejoindre notre club ?
+                Remplissez le formulaire ci-dessous pour devenir membre.
             </p>
 
-            <h3>Pourquoi nous rejoindre ?</h3>
+            <form action="merci.html" method="get">
 
-            <ul>
-                <li>Apprendre de nouvelles technologies et améliorer ses compétences.</li>
-                <li>Participer à des projets informatiques en équipe.</li>
-                <li>Partager ses connaissances avec les autres membres.</li>
-            </ul>
+                <fieldset>
+                    <legend>Vos coordonnées</legend>
 
-            <p>
-                Nous encourageons la créativité et l'<em>apprentissage pratique</em>
-                dans une ambiance conviviale. Le
-                <abbr title="HyperText Markup Language">HTML</abbr>
-                est une technologie importante pour apprendre à créer des pages web.
-            </p>
-        </section>
+                    <label for="nom">Nom complet</label>
+                    <input type="text"
+                           id="nom"
+                           name="nom"
+                           required
+                           minlength="3"
+                           autocomplete="name">
+                    <br><br>
 
-        <section>
-            <h2>Vidéo de présentation</h2>
+                    <label for="email">E-mail</label>
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           required
+                           autocomplete="email">
+                    <br><br>
 
-            <video controls
-                   poster="images/presentation-poster.jpg"
-                   preload="metadata"
-                   width="800"
-                   height="450">
+                    <label for="telephone">Téléphone (8 chiffres)</label>
+                    <input type="tel"
+                           id="telephone"
+                           name="telephone"
+                           pattern="[0-9]{8}"
+                           title="Veuillez entrer exactement 8 chiffres"
+                           required
+                           autocomplete="tel">
+                    <br><br>
 
-                <source src="videos/presentation.mp4" type="video/mp4">
+                    <label for="naissance">Date de naissance</label>
+                    <input type="date"
+                           id="naissance"
+                           name="naissance"
+                           autocomplete="bday">
+                </fieldset>
 
-                <track src="subtitles/presentation-fr.vtt"
-                       kind="captions"
-                       srclang="fr"
-                       label="Français"
-                       default>
+                <fieldset>
+                    <legend>Niveau d'études</legend>
 
-                Votre navigateur ne prend pas en charge la lecture vidéo.
-                <a href="videos/presentation.mp4">
-                    Télécharger la vidéo de présentation
-                </a>.
-            </video>
-        </section>
+                    <input type="radio"
+                           id="l1"
+                           name="niveau"
+                           value="L1"
+                           required>
+                    <label for="l1">Licence 1</label>
+                    <br>
 
-        <section>
-            <h2>Notre localisation</h2>
+                    <input type="radio"
+                           id="l2"
+                           name="niveau"
+                           value="L2">
+                    <label for="l2">Licence 2</label>
+                    <br>
 
-            <iframe
-                title="Carte OpenStreetMap montrant TEK-UP à Ariana"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=10.187,36.896,10.193,36.900&amp;layer=mapnik&amp;marker=36.898035,10.190195"
-                width="600"
-                height="400"
-                style="border:0;"
-                loading="lazy">
-            </iframe>
-        </section>
+                    <input type="radio"
+                           id="l3"
+                           name="niveau"
+                           value="L3">
+                    <label for="l3">Licence 3</label>
+                </fieldset>
 
-        <section>
-            <h2>Prochain rendez-vous</h2>
+                <fieldset>
+                    <legend>Activités qui vous intéressent</legend>
 
-            <p>
-                Notre prochain atelier aura lieu le 15 janvier 2027.
-                Nous allons préparer notre prochain événement.
-            </p>
+                    <input type="checkbox"
+                           id="act-web"
+                           name="activites"
+                           value="web">
+                    <label for="act-web">Développement Web</label>
+                    <br>
 
-            <p>
-                Découvrez le programme de notre
-                <a href="activites.html#hackathon">prochain Hackathon</a>.
-            </p>
+                    <input type="checkbox"
+                           id="act-ia"
+                           name="activites"
+                           value="ia">
+                    <label for="act-ia">Intelligence Artificielle</label>
+                    <br>
+
+                    <input type="checkbox"
+                           id="act-secu"
+                           name="activites"
+                           value="securite">
+                    <label for="act-secu">Cybersécurité</label>
+                </fieldset>
+
+                <section>
+                    <h3>Atelier préféré</h3>
+
+                    <label for="atelier">Choisissez votre atelier :</label>
+
+                    <select id="atelier" name="atelier">
+                        <optgroup label="Développement">
+                            <option value="html">HTML / CSS</option>
+                            <option value="js">JavaScript</option>
+                        </optgroup>
+
+                        <optgroup label="Programmation">
+                            <option value="python">Python</option>
+                            <option value="algo">Algorithmique</option>
+                        </optgroup>
+                    </select>
+                </section>
+
+                <section>
+                    <h3>Langage principal</h3>
+
+                    <label for="langage">Votre langage préféré :</label>
+
+                    <input type="text"
+                           id="langage"
+                           name="langage"
+                           list="langages-list"
+                           autocomplete="off">
+
+                    <datalist id="langages-list">
+                        <option value="Python">
+                        <option value="JavaScript">
+                        <option value="Java">
+                        <option value="C++">
+                    </datalist>
+                </section>
+
+                <section>
+                    <h3>Votre motivation</h3>
+
+                    <label for="motivation">
+                        Expliquez pourquoi vous souhaitez rejoindre le club (500 caractères maximum) :
+                    </label>
+                    <br>
+
+                    <textarea id="motivation"
+                              name="motivation"
+                              maxlength="500"
+                              rows="5"></textarea>
+                </section>
+
+                <section>
+                    <h3>Règlement intérieur</h3>
+
+                    <input type="checkbox"
+                           id="reglement"
+                           name="reglement"
+                           value="accepte"
+                           required>
+
+                    <label for="reglement">
+                        J'accepte le
+                        <a href="docs/reglement.pdf" target="_blank"
+                           rel="noopener noreferrer">
+                            règlement intérieur (PDF)
+                        </a>.
+                    </label>
+                </section>
+
+                <br>
+
+                <button type="submit">Envoyer</button>
+                <button type="reset">Effacer</button>
+
+            </form>
         </section>
     </main>
-
-    <aside>
-        <h2>Le mot du président</h2>
-
-        <blockquote>
-            <p>
-                Le code est un outil pour apprendre, créer et partager.
-                Ensemble, nous pouvons transformer nos idées en projets.
-            </p>
-        </blockquote>
-
-        <p>Le président du TEK-UP Code Club</p>
-    </aside>
 
     <footer>
         <address>
@@ -126,6 +212,7 @@
                 club@tek-up.tn
             </a>
             <br>
+
             Téléphone :
             <a href="tel:+21670000000">+216 70 000 000</a>
         </address>
@@ -133,6 +220,40 @@
         <p>&copy; 2026 TEK-UP Code Club — Tous droits réservés.</p>
     </footer>
 
+    <!--
+    ========================================================================
+    COMPTE-RENDU DES EXPÉRIENCES SUR LE FORMULAIRE
+    ========================================================================
+
+    1. Envoi du formulaire vide :
+       Le navigateur bloque l'envoi et affiche des messages de validation
+       grâce aux attributs required, minlength et pattern.
+
+    2. Envoi avec des données fictives :
+       L'URL contient les données des champs sous la forme name=valeur.
+       Exemple :
+       merci.html?nom=Test&email=test%40test.com&telephone=12345678&niveau=L1
+
+       Un champ sans attribut name n'est pas transmis.
+       Les cases cochées sont transmises, les cases non cochées ne le sont pas.
+
+    3. Suppression de required dans les outils de développement :
+       Si on supprime required du champ nom, le navigateur accepte un nom vide,
+       à condition que les autres validations soient respectées.
+
+       Conclusion : la validation HTML côté navigateur peut être contournée.
+       Une validation côté serveur est également nécessaire.
+
+    4. Pourquoi utiliser POST et pourquoi POST ne suffit-il pas ?
+       POST transmet les données dans le corps de la requête HTTP plutôt
+       que dans l'URL.
+
+       Cependant, POST ne chiffre pas les données.
+       HTTPS est nécessaire pour chiffrer les échanges.
+       Une validation côté serveur est également indispensable.
+
+    ========================================================================
+    -->
+
 </body>
 </html>
-```

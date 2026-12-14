@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercice de débogage CSS</title>
+
+    <style>
+        /* 1. Correction de la police et de la couleur */
+        body {
+            font-family: "Segoe UI", sans-serif;
+            color: #334155;
+            margin: 0;
+        }
+
+        /* 2. Correction des propriétés de h1 */
+        h1 {
+            color: #1e293b;
+            border-bottom: 2px solid #4f46e5;
+            margin-bottom: 1rem;
+        }
+
+        /* 3. Conteneur */
+        .conteneur {
+            width: 300px;
+            background-color: #f1f5f9;
+        }
+
+        /* 4. Correction du modèle de boîte */
+        * {
+            box-sizing: border-box;
+        }
+
+        .carte {
+            width: 300px;
+            padding: 20px;
+            border: 5px solid #1e293b;
+        }
+
+        /* 5. Correction de la spécificité du menu */
+        .menu a {
+            color: #f8fafc;
+        }
+
+        /* 6. Ordre correct des états des liens */
+        a:visited {
+            color: #6b21a8;
+        }
+
+        a:hover {
+            color: #c2410c;
+        }
+
+        a:active {
+            color: #be123c;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Exercice de débogage CSS</h1>
+
+    <nav id="menu" class="menu">
+        <a href="index.html">Accueil</a>
+        <a href="activites.html">Activités</a>
+    </nav>
+
+    <div class="conteneur">
+        <div class="carte">
+            <h2>Carte de test</h2>
+            <p>Cette carte sert à observer le modèle de boîte CSS.</p>
+        </div>
+    </div>
+
+</body>
+</html>
